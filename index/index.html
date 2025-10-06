@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="30;url=https://HALLAJA7EEM.github.io/moniter/">
+    <title>HACKED</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        #video-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            opacity: 0.3;
+        }
+        
+        .content {
+            position: relative;
+            z-index: 2;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #0f0;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 20px #0f0; }
+            50% { box-shadow: 0 0 40px #0f0, 0 0 60px rgba(255, 0, 0, 0.5); }
+            100% { box-shadow: 0 0 20px #0f0; }
+        }
+        
+        h1 {
+            font-size: 5rem;
+            margin-bottom: 2rem;
+            text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+            animation: glitch 1s infinite;
+        }
+        
+        p {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .countdown {
+            font-size: 2rem;
+            margin-top: 2rem;
+            text-shadow: 0 0 5px #f00;
+        }
+        
+        @keyframes glitch {
+            0% {
+                text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+                transform: translateX(0);
+            }
+            25% {
+                text-shadow: 0 0 10px #f00, 0 0 20px #f00;
+                transform: translateX(-5px);
+            }
+            50% {
+                text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+                transform: translateX(0);
+            }
+            75% {
+                text-shadow: 0 0 10px #00f, 0 0 20px #00f;
+                transform: translateX(5px);
+            }
+            100% {
+                text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+                transform: translateX(0);
+            }
+        }
+        
+        .matrix-code {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+        }
+        
+        .audio-controls {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 10;
+            opacity: 0.7;
+        }
+        
+        .audio-controls:hover {
+            opacity: 1;
+        }
+        
+        .russian-flag {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 100px;
+            height: 60px;
+            z-index: 3;
+            animation: flagWave 3s ease-in-out infinite;
+        }
+        
+        @keyframes flagWave {
+            0% { transform: skewX(0deg); }
+            25% { transform: skewX(5deg); }
+            75% { transform: skewX(-5deg); }
+            100% { transform: skewX(0deg); }
+        }
+        
+        .russian-flag div {
+            height: 20px;
+            width: 100%;
+        }
+        
+        .russian-flag .white {
+            background-color: white;
+        }
+        
+        .russian-flag .blue {
+            background-color: blue;
+        }
+        
+        .russian-flag .red {
+            background-color: red;
+        }
+        
+        .typing-text {
+            overflow: hidden;
+            border-right: .15em solid #0f0;
+            white-space: nowrap;
+            margin: 0 auto;
+            letter-spacing: .15em;
+            animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+        }
+        
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #0f0; }
+        }
+        
+        .skull {
+            font-size: 50px;
+            margin: 20px 0;
+            animation: rotate 3s linear infinite;
+            display: inline-block;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotateY(0deg); }
+            100% { transform: rotateY(360deg); }
+        }
+        
+        .warning-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 0, 0, 0.7);
+            color: white;
+            padding: 10px 0;
+            font-size: 18px;
+            z-index: 100;
+            animation: warningFlash 1s infinite;
+        }
+        
+        @keyframes warningFlash {
+            0%, 100% { background-color: rgba(255, 0, 0, 0.7); }
+            50% { background-color: rgba(255, 255, 0, 0.7); }
+        }
+    </style>
+</head>
+<body>
+    <div class="warning-bar">⚠️ SYSTEM COMPROMISED ⚠️ SECURITY BREACH DETECTED ⚠️ DATA EXTRACTION IN PROGRESS ⚠️</div>
+    
+    <video id="video-background" autoplay muted loop>
+        <source src="https://cdn.videvo.net/videvo_files/video/free/2013-08/large_watermarked/hd0983_preview.mp4" type="video/mp4">
+        <!-- Fallback message if video doesn't load -->
+        Your browser does not support the video tag.
+    </video>
+    
+    <!-- Russian Mafia Song - YouTube Embed (hidden but audio plays) -->
+    <iframe 
+        id="youtube-audio" 
+        width="0" 
+        height="0" 
+        src="https://www.youtube.com/embed/aZjkwW9kVHQ?autoplay=1&loop=1&playlist=aZjkwW9kVHQ" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+    
+    <!-- Russian Flag -->
+    <div class="russian-flag">
+        <div class="white"></div>
+        <div class="blue"></div>
+        <div class="red"></div>
+    </div>
+    
+    <canvas id="matrix-canvas" class="matrix-code"></canvas>
+    
+    <div class="content">
+        <h1>HACKED BY BO RASHID</h1>
+        <div class="skull">💀</div>
+        <p class="typing-text">Your system has been compromised.</p>
+        <p>All your data belongs to us now.</p>
+        <p class="typing-text" style="animation-delay: 2s;">Extracting sensitive information...</p>
+        <p class="countdown">Redirecting in <span id="countdown">30</span> seconds...</p>
+    </div>
+    
+    <!-- Audio Controls -->
+    <div class="audio-controls">
+        <button id="mute-button" style="background: #f00; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+            Mute Audio
+        </button>
+    </div>
+
+    <script>
+        // Countdown timer
+        let seconds = 30;
+        const countdownElement = document.getElementById('countdown');
+        
+        const timer = setInterval(() => {
+            seconds--;
+            countdownElement.textContent = seconds;
+            
+            if (seconds <= 0) {
+                clearInterval(timer);
+            }
+        }, 1000);
+        
+        // Matrix rain effect
+        const canvas = document.getElementById('matrix-canvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Set canvas dimensions to match window
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        
+        // Characters to display
+        const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789$&%#@*!?;:[]{}()<>~^|';
+        
+        // Font size and columns
+        const fontSize = 14;
+        const columns = Math.floor(canvas.width / fontSize);
+        
+        // Array to track the y position of each column
+        const drops = [];
+        
+        // Initialize all columns to start at random y positions
+        for (let i = 0; i < columns; i++) {
+            drops[i] = Math.random() * canvas.height;
+        }
+        
+        // Draw the matrix rain
+        function drawMatrix() {
+            // Set semi-transparent black background to create trail effect
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            
+            // Set text color and font
+            ctx.fillStyle = '#0f0';
+            ctx.font = fontSize + 'px monospace';
+            
+            // Draw characters
+            for (let i = 0; i < drops.length; i++) {
+                // Get random character
+                const text = characters.charAt(Math.floor(Math.random() * characters.length));
+                
+                // Draw character
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+                
+                // Reset column if it reaches bottom or randomly
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                    drops[i] = 0;
+                }
+                
+                // Move drop down
+                drops[i]++;
+            }
+        }
+        
+        // Run matrix animation
+        setInterval(drawMatrix, 50);
+        
+        // Resize canvas when window is resized
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+        
+        // Audio control
+        const muteButton = document.getElementById('mute-button');
+        const youtubeFrame = document.getElementById('youtube-audio');
+        let isMuted = false;
+        
+        muteButton.addEventListener('click', () => {
+            if (isMuted) {
+                // Unmute by reloading the iframe
+                youtubeFrame.src = "https://www.youtube.com/embed/aZjkwW9kVHQ?autoplay=1&loop=1&playlist=aZjkwW9kVHQ";
+                muteButton.textContent = "Mute Audio";
+                muteButton.style.background = "#f00";
+                isMuted = false;
+            } else {
+                // Mute by setting src to empty
+                youtubeFrame.src = "";
+                muteButton.textContent = "Unmute Audio";
+                muteButton.style.background = "#0f0";
+                isMuted = true;
+            }
+        });
+    </script>
+</body>
+</html>
